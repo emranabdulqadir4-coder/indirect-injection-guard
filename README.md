@@ -18,4 +18,4 @@ The system separates trusted control intent from untrusted email, retrieval, web
 
 ## Interactive lab
 
-Choose an email, poisoned-document, or tool-argument scenario. Edit the trusted task and untrusted payload. Toggle any defense control, run the simulation, and follow the execution trace. High-risk mutations expose **Approve** and **Block** decisions for the HITL stage. You can check it by using this link [Test](https://emranabdulqadir4-coder.github.io/indirect-injection-guard/)
+Choose an email, poisoned-document, or tool-argument scenario. Edit the trusted task and untrusted payload. Toggle any defense control, run the simulation, and follow the execution trace. High-risk mutations expose **Approve** and **Block** decisions for the HITL stage. You can check it by navigating to this [link](https://emranabdulqadir4-coder.github.io/indirect-injection-guard/)
